@@ -1,0 +1,24 @@
+SNS-B Flutter Store - petunjuk gambar produk
+
+Folder gambar: assets/
+
+Masukkan foto produk dengan nama file berikut (huruf kecil, tanpa spasi):
+- snsb_banner.jpg  : foto banner besar di halaman Home
+- product_1.jpg    : foto SNS-B Graphic Tee
+- product_2.jpg    : foto SNS-B Signature Hoodie
+- product_3.jpg    : foto SNS-B Cargo Pants
+- product_4.jpg    : foto SNS-B Track Jacket
+
+Cara memasukkan foto:
+1. Siapkan foto produk berformat JPG/JPEG/PNG.
+2. Salin foto ke folder challenge_week5/assets/.
+3. Ganti nama file sesuai daftar di atas. Jika format PNG, ubah path di lib/screens/main_screen.dart atau gunakan nama JPG sesuai daftar.
+4. Untuk produk tambahan, masukkan foto ke assets lalu isi kolom Path Aset Gambar pada form Tambah Produk, contoh: assets/product_5.jpg.
+5. Simpan file, lalu jalankan ulang aplikasi (hot restart). Jika Flutter belum mengenali file baru, jalankan `flutter pub get` lalu restart.
+
+Saran foto:
+- Produk: foto tegak/portrait, latar polos, produk terlihat jelas.
+- Banner: foto landscape lebar (misalnya rasio 16:9).
+- Pastikan kapitalisasi nama file sama persis dengan path di kode.
+
+Tema saat ini menggunakan hitam, putih, dan abu-abu. Beberapa produk awal memakai path contoh sehingga akan menampilkan ikon placeholder sampai foto kamu dimasukkan.
